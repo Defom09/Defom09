@@ -9,10 +9,15 @@ connecting devices, local file sharing, and practical desktop tools.
 | --- | --- | --- |
 | [Orbit](https://github.com/Defom09/orbit) | Control a GNOME Wayland desktop from Android over a private Tailscale network. | Python · Java · JavaScript |
 | [CPShare](https://github.com/Defom09/cpshare) | Send text, images, and files between Linux and Android on a local network. | Flutter · Dart · Kotlin |
+| [Cameo Pub](https://github.com/Defom09/cameopub) | Agency website frontend with animated sections and a quote dialog. | Next.js · React · TypeScript |
 
-Both projects include setup instructions, automated checks, and explicit
+Orbit and CPShare include setup instructions, automated checks, and explicit
 verification limits. Orbit is a personal preview; CPShare is intended for trusted
 local networks. Their READMEs distinguish tested behavior from remaining device checks.
+
+I also maintain a [DupeDB Java API fork](https://github.com/Defom09/dupedb-minecraft-mod).
+My changes repair the library build and clarify its unfinished Minecraft integration;
+the API implementation and test suite are credited to upstream.
 
 ### Technologies in my projects
 
