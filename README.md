@@ -15,10 +15,6 @@ Orbit and CPShare include setup instructions, automated checks, and explicit
 verification limits. Orbit is a personal preview; CPShare is intended for trusted
 local networks. Their READMEs distinguish tested behavior from remaining device checks.
 
-I also maintain a [DupeDB Java API fork](https://github.com/Defom09/dupedb-minecraft-mod).
-My changes repair the library build and clarify its unfinished Minecraft integration;
-the API implementation and test suite are credited to upstream.
-
 ### Technologies in my projects
 
 <p>
@@ -41,7 +37,6 @@ Android clients, Flutter interfaces, and React/Next.js projects.
 - Local-first applications and cross-device workflows.
 - Realtime interfaces and voice application experiments.
 
-My public repositories also include upstream forks used for exploration. The
-selected projects above are the starting point for reviewing my own application work.
+The selected projects above are the starting point for reviewing my application work.
 
 [Explore repositories](https://github.com/Defom09?tab=repositories)
